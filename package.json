@@ -1,0 +1,12 @@
+{
+  "name": "tram-giai-khat",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "python3 -m http.server 3000 --directory dist",
+    "test:browser": "python3 tests/browser.py"
+  }
+}

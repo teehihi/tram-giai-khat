@@ -1,0 +1,9 @@
+node_modules/
+dist/
+captures/
+audio-capture/
+combo-capture/
+deliver/
+result-*.png
+__pycache__/
+.DS_Store

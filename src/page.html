@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f6edcf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23295849'/%3E%3Cpath d='m7 10 3 16h12l3-16z' fill='%23f8e5a8'/%3E%3Cpath d='m8 15 16-2-1 5-14 2z' fill='%23c94b35'/%3E%3Cpath d='m16 11 3-7 6-1' stroke='%23ffe4a4' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<title>Trạm Giải Khát · Hẻm Arcade</title>
+<!-- STYLE -->
+</head>
+<body>
+<div id="street"></div>
+<div id="lobby"></div>
+<header class="scene-controls" hidden>
+ <button id="shift-menu" class="shift-button" aria-label="Chọn màn"><i data-icon="sun"></i><span id="time-tag"></span><span class="chevron">⌄</span></button>
+ <div class="utilities"><button id="help" aria-label="Cách chơi" title="Cách chơi"><i data-icon="book"></i></button><button id="audio" aria-label="Tắt âm thanh" title="Tắt âm thanh"></button></div>
+</header>
+<main hidden class="stall" aria-label="Quầy nước Trạm Giải Khát">
+ <div class="cart-shadow" aria-hidden="true"></div>
+ <div class="upright left" aria-hidden="true"></div><div class="upright right" aria-hidden="true"></div>
+ <div class="sunshade" aria-hidden="true"><div></div><i></i></div>
+ <div class="clearance"><div id="customer" aria-hidden="true"></div></div>
+ <div class="worktop">
+   <div class="side left-side" aria-hidden="true"><div id="blender"></div><div class="drain"></div></div>
+   <div class="side right-side" aria-hidden="true"><div id="straws"></div><div id="bowl"></div></div>
+   <section class="machine" aria-label="Khay pha chế">
+    <div class="order-rail">
+     <div class="glass-stand"><div id="drink" role="meter" aria-label="Tiến độ pha ly" aria-valuemin="0" aria-valuemax="100"></div></div>
+     <div class="order-slip"><span class="clip" aria-hidden="true"></span><div class="recipe-line"><small id="ticket-number"></small><h1 id="recipe-name"></h1></div><div id="goals"></div></div>
+     <div class="counter"><span class="micro">LƯỢT CÒN</span><strong id="turns"></strong><i aria-hidden="true"></i></div>
+    </div>
+    <div class="tray-lip"><div id="board" role="group" aria-label="Khay ghép 7 hàng 7 cột" aria-describedby="keyboard"><div id="pieces"></div><div id="guide-path" aria-hidden="true"></div><div id="effects" aria-hidden="true"></div></div></div>
+    <div class="sill"><div id="board-message" role="status" aria-live="polite"></div><button id="hint" title="Xem một nước đi"><i data-icon="bulb"></i>Gợi ý</button></div>
+   </section>
+ </div>
+ <div class="apron"><div id="lesson-note" hidden></div><div class="vent"></div><div class="drawer"><span></span></div><div class="cart-plate">Q.3 <b>◆</b> SÀI GÒN</div></div>
+ <div class="wheel near" aria-hidden="true"></div><div class="wheel far" aria-hidden="true"></div>
+ <div id="served" aria-hidden="true"></div>
+</main>
+<main id="counter-result" aria-labelledby="counter-title" hidden></main>
+<div id="flight-layer" aria-hidden="true"></div>
+<p class="sr-only" id="keyboard">Dùng phím mũi tên để di chuyển. Nhấn Enter hoặc phím cách để chọn hai ô liền kề. Escape để bỏ chọn.</p>
+<dialog id="dialog"><div class="dialog-content"></div></dialog>
+<!-- SCRIPT -->
+</body>
+</html>
